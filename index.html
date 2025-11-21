@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>California Pizza</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Delicious Pizza</div>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#deals">Deals</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#" class="cta-button">Order Now</a>
+            <div class="hamburger">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-slider">
+            <div class="slide" style="background-image: url('https://images.pexels.com/photos/1146760/pexels-photo-1146760.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');">
+                <div class="slide-content">
+                    <h1>Handcrafted Perfection</h1>
+                    <p>Experience a symphony of flavors in every slice.</p>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('https://images.pexels.com/photos/1653877/pexels-photo-1653877.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');">
+                <div class="slide-content">
+                    <h1>The Art of Pizza</h1>
+                    <p>Where tradition meets culinary innovation.</p>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('https://images.pexels.com/photos/3682837/pexels-photo-3682837.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');">
+                <div class="slide-content">
+                    <h1>Fresh Ingredients, Bold Tastes</h1>
+                    <p>Locally sourced, globally inspired.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="best-sellers">
+            <h2>Our Best Sellers</h2>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <img src="https://images.pexels.com/photos/825661/pexels-photo-825661.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Margherita Pizza">
+                    <div class="menu-card-content">
+                        <h3>Margherita Pizza</h3>
+                        <p>A classic with fresh mozzarella, tomatoes, and basil.</p>
+                        <span class="price">$12.99</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <img src="https://images.pexels.com/photos/1166120/pexels-photo-1166120.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Pepperoni Pizza">
+                    <div class="menu-card-content">
+                        <h3>Pepperoni Pizza</h3>
+                        <p>Loaded with premium pepperoni and mozzarella cheese.</p>
+                        <span class="price">$14.99</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <img src="https://images.pexels.com/photos/315755/pexels-photo-315755.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="BBQ Chicken Pizza">
+                    <div class="menu-card-content">
+                        <h3>BBQ Chicken Pizza</h3>
+                        <p>Grilled chicken, red onions, and a tangy BBQ sauce.</p>
+                        <span class="price">$15.99</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+<section id="menu">
+    <h2>Our Menu</h2>
+    <div class="category-tabs">
+        <button class="tab-link active" data-category="all">All</button>
+        <button class="tab-link" data-category="pizza">Pizza</button>
+        <button class="tab-link" data-category="pasta">Pasta</button>
+        <button class="tab-link" data-category="sandwiches">Sandwiches</button>
+        <button class="tab-link" data-category="starters">Starters</button>
+        <button class="tab-link" data-category="beverages">Beverages</button>
+        <button class="tab-link" data-category="desserts">Desserts</button>
+    </div>
+
+    <div class="menu-grid">
+
+        <!-- PIZZA -->
+        <div class="menu-card" data-category="pizza">
+            <img src="https://images.pexels.com/photos/825661/pexels-photo-825661.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Margherita Pizza">
+            <div class="menu-card-content">
+                <h3>Margherita Pizza</h3>
+                <p>A classic with fresh mozzarella, tomatoes, and basil.</p>
+                <span class="price">$12.99</span>
+            </div>
+        </div>
+
+        <div class="menu-card" data-category="pizza">
+            <img src="https://images.pexels.com/photos/1166120/pexels-photo-1166120.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Pepperoni Pizza">
+            <div class="menu-card-content">
+                <h3>Pepperoni Pizza</h3>
+                <p>Loaded with premium pepperoni and mozzarella cheese.</p>
+                <span class="price">$14.99</span>
+            </div>
+        </div>
+
+        <!-- PASTA -->
+        <div class="menu-card" data-category="pasta">
+            <img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Spaghetti Bolognese">
+            <div class="menu-card-content">
+                <h3>Spaghetti Bolognese</h3>
+                <p>A rich and meaty sauce over a bed of fresh spaghetti.</p>
+                <span class="price">$16.99</span>
+            </div>
+        </div>
+
+        <!-- SANDWICHES -->
+        <div class="menu-card" data-category="sandwiches">
+            <img src="https://images.pexels.com/photos/1647163/pexels-photo-1647163.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Chicken Sandwich">
+            <div class="menu-card-content">
+                <h3>Chicken Sandwich</h3>
+                <p>Grilled chicken breast with lettuce, tomato, and mayo.</p>
+                <span class="price">$11.99</span>
+            </div>
+        </div>
+
+        <!-- STARTERS -->
+        <div class="menu-card" data-category="starters">
+            <img src="https://images.pexels.com/photos/410648/pexels-photo-410648.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Garlic Bread">
+            <div class="menu-card-content">
+                <h3>Garlic Bread</h3>
+                <p>Freshly baked bread topped with garlic butter and herbs.</p>
+                <span class="price">$5.99</span>
+            </div>
+        </div>
+
+        <div class="menu-card" data-category="starters">
+            <img src="https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Crispy Chicken Wings">
+            <div class="menu-card-content">
+                <h3>Crispy Chicken Wings</h3>
+                <p>Golden-fried wings served with spicy and tangy sauces.</p>
+                <span class="price">$9.99</span>
+            </div>
+        </div>
+
+        <!-- BEVERAGES -->
+        <div class="menu-card" data-category="beverages">
+            <img src="https://images.pexels.com/photos/3676/girl-morning-breakfast-orange-juice.jpg?auto=compress&cs=tinysrgb&w=800" alt="Fresh Orange Juice">
+            <div class="menu-card-content">
+                <h3>Fresh Orange Juice</h3>
+                <p>Refreshing, freshly squeezed oranges served chilled.</p>
+                <span class="price">$4.99</span>
+            </div>
+        </div>
+
+        <div class="menu-card" data-category="beverages">
+            <img src="https://images.pexels.com/photos/434295/pexels-photo-434295.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Iced Coffee">
+            <div class="menu-card-content">
+                <h3>Iced Coffee</h3>
+                <p>Rich cold brew coffee served over ice with cream.</p>
+                <span class="price">$3.99</span>
+            </div>
+        </div>
+
+        <!-- DESSERTS -->
+        <div class="menu-card" data-category="desserts">
+            <img src="https://images.pexels.com/photos/3026809/pexels-photo-3026809.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Chocolate Lava Cake">
+            <div class="menu-card-content">
+                <h3>Chocolate Lava Cake</h3>
+                <p>Warm chocolate cake with a gooey molten center.</p>
+                <span class="price">$7.99</span>
+            </div>
+        </div>
+
+        <div class="menu-card" data-category="desserts">
+            <img src="https://images.pexels.com/photos/1126359/pexels-photo-1126359.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Strawberry Cheesecake">
+            <div class="menu-card-content">
+                <h3>Strawberry Cheesecake</h3>
+                <p>Creamy cheesecake topped with fresh strawberry glaze.</p>
+                <span class="price">$8.49</span>
+            </div>
+        </div>
+
+        <div class="menu-card" data-category="desserts">
+            <img src="https://images.pexels.com/photos/3026801/pexels-photo-3026801.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Blueberry Muffin">
+            <div class="menu-card-content">
+                <h3>Blueberry Muffin</h3>
+                <p>Soft muffin bursting with fresh blueberries.</p>
+                <span class="price">$5.99</span>
+            </div>
+        </div>
+
+        <div class="menu-card" data-category="desserts">
+            <img src="https://images.pexels.com/photos/3026807/pexels-photo-3026807.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Vanilla Cupcake">
+            <div class="menu-card-content">
+                <h3>Vanilla Cupcake</h3>
+                <p>Fluffy vanilla cupcake with creamy frosting and sprinkles.</p>
+                <span class="price">$4.99</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+        <section id="deals">
+            <h2>Special Deals</h2>
+            <div class="deals-container">
+                <div class="deal-card">
+                    <div class="deal-content">
+                        <h3>Family Feast</h3>
+                        <p>Get 2 large pizzas, a side of garlic bread, and a 2-liter soda for only $29.99.</p>
+                        <a href="#" class="cta-button">Order Now</a>
+                    </div>
+                </div>
+                <div class="deal-card">
+                    <div class="deal-content">
+                        <h3>Lunch Special</h3>
+                        <p>Any personal pizza and a fountain drink for just $9.99. Available weekdays 11am-2pm.</p>
+                        <a href="#" class="cta-button">Order Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <h2>About Delicious Pizza</h2>
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="https://images.pexels.com/photos/327158/pexels-photo-327158.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Restaurant Interior">
+                    </div>
+                    <div class="about-text">
+                        <h3>A Passion for Pizza</h3>
+                        <p>Founded in 2025, California Pizza was born from a simple yet powerful idea: to create the perfect pizza. We believe in using only the freshest, locally-sourced ingredients, and combining traditional techniques with innovative flavors. Our dough is made fresh daily, and our sauces are crafted from scratch.</p>
+                        <p>Our mission is to provide an unforgettable dining experience, from the first bite to the last. We're more than just a pizza place; we're a gathering spot for friends, families, and food lovers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h2>Contact & Location</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Visit Us</h3>
+                        <p>123 Pizza Lane, Foodie City, CA 90210</p>
+                        <h3>Call Us</h3>
+                        <p>(555) 123-4567</p>
+                        <h3>Hours</h3>
+                        <p>Mon - Sat: 11am - 10pm</p>
+                        <p>Sun: 12pm - 9pm</p>
+                    </div>
+                    <div class="contact-map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3305.719833354027!2d-118.34533638478937!3d34.0522349806069!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2c75ddc27da13%3A0x28a2d63347b45a6!2sCalifornia%20Pizza%20Kitchen!5e0!3m2!1sen!2sus!4v1678886400000!5m2!1sen!2sus" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section about">
+                <h1 class="logo-text"><span>Delicious</span>Pizza</h1>
+                <p>
+                    The best pizza in town. Made with love and the freshest ingredients.
+                </p>
+                <div class="contact">
+                    <span><i class="fas fa-phone"></i> &nbsp; 123-456-789</span>
+                    <span><i class="fas fa-envelope"></i> &nbsp; info@californiapizza.com</span>
+                </div>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section links">
+                <h2>Quick Links</h2>
+                <br>
+                <ul>
+                    <a href="#"><li>Events</li></a>
+                    <a href="#"><li>Team</li></a>
+                    <a href="#"><li>Mentores</li></a>
+                    <a href="#"><li>Gallery</li></a>
+                    <a href="#"><li>Terms and Conditions</li></a>
+                </ul>
+            </div>
+
+            <div class="footer-section contact-form">
+                <h2>Contact us</h2>
+                <br>
+                <form action="index.html" method="post">
+                    <input type="email" name="email" class="text-input contact-input" placeholder="Your email address...">
+                    <textarea rows="4" name="message" class="text-input contact-input" placeholder="Your message..."></textarea>
+                    <button type="submit" class="btn btn-big contact-btn">
+                        <i class="fas fa-envelope"></i>
+                        Send
+                    </button>
+                </form>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            &copy; Deliciouspizza.com | Designed by Gemini
+        </div>
+    </footer>
+
+    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
